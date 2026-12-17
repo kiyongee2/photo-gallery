@@ -1,7 +1,8 @@
 from flask import Flask, render_template
 import os
 
-app = Flask(__name__)  # Flask 앱 생성
+# app = Flask(__name__)  # Flask 앱 생성
+app = Flask(__name__, static_folder="public/static", static_url_path="/static")
 
 # 홈 페이지: templates/index.html 표시
 @app.route("/")
