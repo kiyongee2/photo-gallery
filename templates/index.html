@@ -4,25 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>사진 갤러리 메인</title>
-  <style>
-      body {
-          background-color: #f0f0f0;
-          margin: 0;
-          padding: 20px;
-      }
-      h1 {color: #333;}
-      #gallery-link {margin-top: 20px;}
-  </style>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-  <h2>어느 봄날 카페에서...</h2>
-  <img 
-    src="{{ url_for('static', filename='spring_cafe.jpg') }}" 
-    alt="어느 봄날 카페에서" 
-    style="max-width: 30%; height: auto;"
-  >
-  <div id="gallery-link">
-    <a href="{{ url_for('gallery') }}">갤러리 가기</a>
+  <div class="container">
+    <h2>어느 봄날 카페에서...</h2>
+    <img class="main-photo"
+      src="{{ url_for('static', filename='spring_cafe.jpg') }}" 
+      alt="어느 봄날 카페에서" 
+    >
+    <div id="gallery-link">
+      <a href="{{ url_for('gallery') }}">갤러리 가기</a>
+    </div>
   </div>
 </body>
 </html>

@@ -1,0 +1,27 @@
+/* 메인 스타일 */
+body {
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+h1 {color: #333;}
+.main-photo {
+    max-width: 50%;
+    height: auto;
+    border-radius: 10px;
+}
+#gallery-link {margin-top: 20px;}
+
+/* 갤러리 스타일 */
+h2{margin-left: 20px;}
+.gallery-photo {
+    width: 200px;
+    height: auto;
+    border-radius: 4px;
+}
+#home-link {margin-top: 20px; }

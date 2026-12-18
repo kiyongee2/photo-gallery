@@ -2,6 +2,7 @@ from flask import Flask, render_template
 import os
 
 # app = Flask(__name__)  # Flask 앱 생성
+# static_folder="public/static"로 변경하여 정적 파일 경로를 지정 - 배포
 app = Flask(__name__, static_folder="public/static", static_url_path="/static")
 
 # 홈 페이지: templates/index.html 표시
